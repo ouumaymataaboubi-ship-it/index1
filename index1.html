@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Excel / CSV Comparison Tool Created By Oumayma Taboubi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Excel / CSV Comparison Tool Created By Oumayma Taboubi</h1>
+
+<button class="download-btn" onclick="downloadTable2AsExcel()">
+    Download Final AX Table with Anomalies
+</button>
+
+<label for="fileInput1" class="file-label">Choose Client Excel File</label>
+<input type="file" id="fileInput1" accept=".xlsx,.xls,.csv" onchange="readFile(1)">
+
+<label for="fileInput2" class="file-label">Choose AX Excel File</label>
+<input type="file" id="fileInput2" accept=".xlsx,.xls,.csv" onchange="readFile(2)">
+
+<h2>Table 1:</h2>
+<div class="table-container">
+    <table id="dataTable1"><thead></thead><tbody></tbody></table>
+</div>
+
+<div id="smallTableContainer1" class="small-table-card" style="display:none;">
+    <h2>Small Table 1:</h2>
+    <div class="table-container">
+        <table id="smallTable1"><thead></thead><tbody></tbody></table>
+    </div>
+</div>
+
+<h2>Table 2:</h2>
+<div class="table-container">
+    <table id="dataTable2"><thead></thead><tbody></tbody></table>
+</div>
+
+<div id="smallTableContainer2" class="small-table-card" style="display:none;">
+    <h2>Small Table 2:</h2>
+    <div class="table-container">
+        <table id="smallTable2"><thead></thead><tbody></tbody></table>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
